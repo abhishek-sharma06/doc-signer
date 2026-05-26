@@ -5,7 +5,7 @@ A secure, responsive web-based document signing system built with Core PHP (MVC)
 ## Features
 
 ### Admin Panel
-- **Secure Login**: Access the portal securely (Default user: `admin`, pass: `admin123`).
+- **Secure Login**: Access the portal securely (Default user: `admin`, pass: `admin`).
 - **Dashboard Overview**: View counts of assigned, completed, and pending documents.
 - **Upload & Assign**: Upload PDF documents and assign them to registered users.
 - **Audit Logging**: All signatures are logged.
